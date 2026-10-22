@@ -138,6 +138,9 @@
     }
     a.pub-btn:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
     .pub-btn.tag { background: var(--wash); border-color: transparent; }
+    .poster-menu summary { cursor: pointer; list-style: none; }
+    .poster-menu summary::-webkit-details-marker { display: none; }
+    .poster-menu summary:hover, .poster-menu[open] summary { border-color: var(--accent); color: var(--accent); }
 
     /* EXPERIENCE: a real timeline, so dates lead each row */
     .exp-list { list-style: none; }
@@ -151,7 +154,7 @@
     .exp-head .exp-role { margin-bottom: 0; }
     .exp-logo { width: 44px; height: 44px; flex-shrink: 0; object-fit: contain; padding: 4px; background: #fff; border: 1px solid var(--rule); border-radius: 8px; }
     .exp-desc { color: var(--mid); font-size: 0.93rem; max-width: 64ch; }
-    .exp-links { margin-top: 0.6rem; display: flex; gap: 0.45rem; flex-wrap: wrap; }
+    .exp-links { margin-top: 0.6rem; display: flex; gap: 0.45rem; flex-wrap: wrap; align-items: flex-start; }
 
     /* PROJECTS */
     .projects-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.75rem 2.25rem; }
@@ -271,6 +274,13 @@
                 <p class="exp-desc">Machine learning and uncertainty quantification for Mars solar wind research, plus AI tooling for the Artemis III mission.</p>
                 <div class="exp-links">
                   <a class="pub-btn" href="https://docs.google.com/presentation/d/e/2PACX-1vRoAZOMh1crJZtic1Yq6UdAeKB3qhsrYf9X0SPLRkZ39e5MujBqwVpO5YigF9C2GQ/pub?start=false&amp;loop=false&amp;delayms=3000" target="_blank" rel="noopener"><i class="fa-regular fa-file-powerpoint"></i>Slides</a>
+                  <details class="poster-menu">
+                    <summary class="pub-btn"><i class="fa-regular fa-image"></i>Posters</summary>
+                    <div class="exp-links">
+                      <a class="pub-btn" href="600_Poster_Gowrishetti.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i>Multi-Fidelity UQ in Space Missions</a>
+                      <a class="pub-btn" href="CB_poster_mars_uq.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i>Solar Wind Uncertainty at Mars</a>
+                    </div>
+                  </details>
                 </div>
               </div>
             </li>
