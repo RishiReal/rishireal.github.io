@@ -120,28 +120,6 @@
     .section-heading { font-family: var(--serif); font-weight: 600; font-size: 1.6rem; margin-bottom: 1.6rem; }
     .section-intro { color: var(--mid); margin: -0.9rem 0 1.6rem; max-width: 62ch; }
 
-    /* RESEARCH */
-    .pub-list { display: flex; flex-direction: column; gap: 2.2rem; }
-    .pub-item { display: grid; grid-template-columns: 150px 1fr; gap: 0 1.6rem; align-items: start; }
-    .pub-thumb {
-      width: 150px; aspect-ratio: 4/3; object-fit: cover;
-      border: 1px solid var(--rule); border-radius: 6px; background: var(--wash);
-    }
-    .pub-title { font-family: var(--serif); font-weight: 600; font-size: 1.12rem; line-height: 1.35; margin-bottom: 0.2rem; }
-    .pub-venue { font-size: 0.88rem; color: var(--muted); margin-bottom: 0.6rem; }
-    .pub-desc { font-size: 0.94rem; color: var(--mid); margin-bottom: 0.4rem; max-width: 64ch; }
-    .pub-links { display: flex; gap: 0.45rem; flex-wrap: wrap; }
-    .pub-btn {
-      display: inline-flex; align-items: center; gap: 0.35rem;
-      font-size: 0.8rem; font-weight: 500; padding: 0.2rem 0.65rem;
-      border: 1px solid var(--rule); border-radius: 5px; color: var(--mid); background: var(--paper);
-    }
-    a.pub-btn:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
-    .pub-btn.tag { background: var(--wash); border-color: transparent; }
-    .poster-menu summary { cursor: pointer; list-style: none; }
-    .poster-menu summary::-webkit-details-marker { display: none; }
-    .poster-menu summary:hover, .poster-menu[open] summary { border-color: var(--accent); color: var(--accent); }
-
     /* EXPERIENCE: a real timeline, so dates lead each row */
     .exp-list { list-style: none; }
     .exp-item { padding: 1.25rem 0; border-top: 1px dashed var(--rule); }
@@ -154,7 +132,6 @@
     .exp-head .exp-role { margin-bottom: 0; }
     .exp-logo { width: 44px; height: 44px; flex-shrink: 0; object-fit: contain; padding: 4px; background: #fff; border: 1px solid var(--rule); border-radius: 8px; }
     .exp-desc { color: var(--mid); font-size: 0.93rem; max-width: 64ch; }
-    .exp-links { margin-top: 0.6rem; display: flex; gap: 0.45rem; flex-wrap: wrap; align-items: flex-start; }
 
     /* PRESENTATIONS & POSTERS */
     .work-list { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
@@ -185,9 +162,7 @@
       .flip-card, .flip-front img, .flip-back img { width: 112px; height: 112px; }
       .flip-hint { display: none; }
       .profile-side { align-items: center; }
-      .pub-item { grid-template-columns: 1fr; }
       .exp-head { flex-wrap: wrap; }
-      .pub-thumb { width: 100%; max-width: 320px; margin-bottom: 0.9rem; }
       .exp-when { flex-basis: 100%; margin-left: 0; text-align: left; white-space: normal; }
       .exp-when span { display: inline; }
       .exp-when span + span::before { content: ", "; }
@@ -274,16 +249,6 @@
                   <div class="exp-when"><span>Jun 2026 – Present</span><span>Greenbelt, MD</span></div>
                 </div>
                 <p class="exp-desc">Machine learning and uncertainty quantification for Mars solar wind research; optimization for the Artemis III mission.</p>
-                <div class="exp-links">
-                  <a class="pub-btn" href="https://ntrs.nasa.gov/api/citations/20260010910/downloads/QUAnT_Presentation_Gowrishetti_Public.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-powerpoint"></i>Slides</a>
-                  <details class="poster-menu">
-                    <summary class="pub-btn"><i class="fa-regular fa-image"></i>Posters</summary>
-                    <div class="exp-links">
-                      <a class="pub-btn" href="600_Poster_Gowrishetti.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i>Multi-Fidelity UQ in Space Missions</a>
-                      <a class="pub-btn" href="https://sservi.nasa.gov/mars-l1/posters/view?p=chris-bard" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i>Solar Wind Uncertainty at Mars</a>
-                    </div>
-                  </details>
-                </div>
               </div>
             </li>
 
@@ -298,10 +263,6 @@
                   <div class="exp-when"><span>Feb – May 2026</span><span>Ithaca, NY</span></div>
                 </div>
                 <p class="exp-desc">Studied whether LLM agents can solve physics inverse problems without gradients.</p>
-                <div class="exp-links">
-                  <a class="pub-btn" href="https://drive.google.com/file/d/1HIOF-HLAIsM-MNfiDT4pAjEVxhBXru6J/view?usp=sharing" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i>Report</a>
-                  <a class="pub-btn" href="https://github.com/RishiReal/inverse_agent" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i>Code</a>
-                </div>
               </div>
             </li>
 
