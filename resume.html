@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Rishik Gowrishetti – Resume</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+<style>
+  @page { size: letter; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { background: #e9ebee; }
+  body { font-family: 'EB Garamond', Garamond, 'Times New Roman', serif; font-size: 10.5pt; line-height: 1.25; color: #000; }
+  .page {
+    width: 8.5in; min-height: 11in; margin: 24px auto; background: #fff;
+    padding: 0.528in 0.611in 0.5in; box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+  }
+  a { color: #000; text-decoration: underline; text-underline-offset: 1.5px; text-decoration-thickness: 0.5px; }
+  h1 { font-size: 20pt; font-weight: 700; text-align: center; line-height: 22pt; }
+  .contact { text-align: center; }
+  h2 { font-size: 11pt; font-weight: 700; text-transform: uppercase; border-bottom: 0.75pt solid #000; padding-bottom: 1pt; margin: 5pt 0 1.5pt; }
+  .row { display: flex; justify-content: space-between; gap: 1em; }
+  .row > :last-child { white-space: nowrap; text-align: right; }
+  .entry { margin-top: 4pt; }
+  h2 + .entry { margin-top: 1pt; }
+  .b { font-weight: 700; }
+  .sub { font-style: italic; margin-top: 0.5pt; }
+  ul { list-style: none; }
+  li { position: relative; padding-left: 0.27in; }
+  li::before { content: "•"; position: absolute; left: 0.1in; }
+  .actions { width: 8.5in; margin: 16px auto 0; display: flex; justify-content: flex-end; gap: 8px; font-family: -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 13px; }
+  .actions a, .actions button { border: 1px solid #c5cad3; background: #fff; color: #1a2433; padding: 6px 12px; border-radius: 6px; cursor: pointer; text-decoration: none; font: inherit; }
+  @media print {
+    html { background: #fff; }
+    .page { margin: 0; box-shadow: none; }
+    .actions { display: none; }
+  }
+  @media screen and (max-width: 860px) {
+    .page { width: auto; min-height: 0; margin: 0; padding: 20px 16px; box-shadow: none; }
+    .actions { width: auto; padding: 0 16px; }
+    .row { flex-wrap: wrap; }
+  }
+</style>
+</head>
+<body>
+<div class="actions">
+  <a href="index.html">← Back to site</a>
+  <button type="button" onclick="window.print()">Print / Save as PDF</button>
+</div>
+<main class="page">
+  <h1>Rishik Gowrishetti</h1>
+  <div class="contact"><a href="https://rishireal.github.io">rishireal.github.io</a> | <a href="https://github.com/rishireal">github.com/rishireal</a> | <a href="https://linkedin.com/in/rishikgowrishetti/">linkedin.com/in/rishikgowrishetti</a> | <a href="mailto:rg796@cornell.edu">rg796@cornell.edu</a> | +1 (475) 204-8682</div>
+
+  <h2>Education</h2>
+  <div class="entry row"><span class="b">Cornell University</span><span class="b">Ithaca, NY</span></div>
+  <div class="row"><span>Master of Engineering in Computer Science (Accelerated)</span><span>Expected May 2028</span></div>
+  <div class="row"><span>Bachelor of Arts in Statistical Science and Computer Science | <span class="b">GPA: 3.72</span></span><span>Expected Dec 2027</span></div>
+  <div><span class="b">Relevant Coursework:</span> Object-Oriented Programming &amp; Data Structures, Functional Programming, Data Mining &amp; Machine Learning, Probability &amp; Statistics, Linear Algebra, Multivariable Calculus, Discrete Math</div>
+  <div><span class="b">Involvements:</span> CS 1110 Teaching Consultant (100+ students); YouTube Creator (186K subscribers); Analyst, Cornell Data Journal; VP of Brotherhood, Kappa Theta Pi; 2025 &amp; 2026 Ivy League Champion, Cornell Powerlifting</div>
+
+  <h2>Experience</h2>
+  <div class="entry row"><span><span class="b">NASA Goddard Space Flight Center</span> | <a href="https://ntrs.nasa.gov/api/citations/20260010910/downloads/QUAnT_Presentation_Gowrishetti_Public.pdf">Presentation</a> | <a href="https://rishireal.github.io/600_Poster_Gowrishetti.pdf">UQ Poster</a> | <a href="https://sservi.nasa.gov/mars-l1/posters/view?p=chris-bard">Mars Poster</a> | <a href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2070556">AGU26 Abstract</a></span><span class="b">Greenbelt, MD</span></div>
+  <div class="row"><span>Research Assistant, Uncertainty Quantification &amp; Scientific Machine Learning</span><span>Jun 2026 – Dec 2026</span></div>
+  <div class="sub">QUAnT, a multi-fidelity uncertainty quantification toolkit: Mars solar wind (Mars-L1) &amp; Dragonfly mission</div>
+  <ul>
+    <li>Ported the group’s MATLAB UQ toolkit to Python (NumPy, SciPy), with unit testing and code review on every PR</li>
+    <li>Built a research assistant on Claude with custom skills that finds papers, fact-checks citations, and drafts code and slides</li>
+    <li>Trained a coronal mass ejection (CME) hit-probability classifier on 2,421 events from a 31-run simulation ensemble with leave-one-run-out validation (AUC 0.995); fixing mislabeled late launches nearly doubled its error reduction (47% to 86%)</li>
+    <li>Proposed and built a Bayesian neural network surrogate (JAX, NumPyro) that returns forecasts with uncertainty; got its Hamiltonian Monte Carlo sampler to converge and traced its quiet-period errors to an overfit upstream input</li>
+  </ul>
+  <div class="sub">Artemis III Science Team</div>
+  <ul>
+    <li>Assessed risks to Artemis III surface science activities for the Utilization Science team; flagged issues and compiled objectives</li>
+    <li>Automated the team’s master spreadsheet in Excel VBA so section tabs and a read-only view stay in sync with two-way edits</li>
+  </ul>
+
+  <div class="entry row"><span><span class="b">Computational Mechanics &amp; Scientific AI Lab</span> | <a href="https://github.com/RishiReal/inverse_agent">GitHub</a> | <a href="https://drive.google.com/file/d/1HIOF-HLAIsM-MNfiDT4pAjEVxhBXru6J/view?usp=sharing">Technical Report</a></span><span class="b">Ithaca, NY</span></div>
+  <div class="row"><span>Research Assistant, advised by Prof. Jian-Xun Wang</span><span>Feb 2026 – May 2026</span></div>
+  <ul>
+    <li>Created an evaluation harness in Python (MCP server and client, Groq API) that benchmarks an LLM agent driving a JAX heat-equation solver as a tool; logged 300+ trials as structured JSON</li>
+    <li>Wrote Python scripts to parse the JSON output; showed success fell from 75% to 26% as sensors rose from 1 to 5</li>
+    <li>Diagnosed why the agent’s bisection fails on non-dyadic targets; recommended golden-section/Brent fixes</li>
+    <li>Reached one-step convergence (5/5 runs) by grounding the agent’s prompt in the physics formulas</li>
+  </ul>
+
+  <div class="entry row"><span><span class="b">Cryptonest</span> (Google Cloud Platform Startup)</span><span class="b">Houston, TX</span></div>
+  <div class="row"><span>AI/ML &amp; Business Development Intern</span><span>Jun 2025 – Aug 2025</span></div>
+  <ul>
+    <li>Shipped an Efficient Frontier dashboard (Python, Flask, Plotly) with PnL tracking and asset filtering for allocation decisions</li>
+    <li>Designed a Portfolio Analyzer agent (MCP, LangGraph) behind a REST API that automates portfolio diagnostics</li>
+    <li>Forecasted crypto market regimes (random forest, walk-forward); a strategy on that signal beat the firm’s allocation 1.5×</li>
+  </ul>
+
+  <h2>Projects &amp; Activities</h2>
+  <div class="entry row"><span><span class="b">Twogether: AI Date Planner over iMessage</span> (YHack Spring 2026) | <a href="https://devpost.com/software/twogether-r037c8">Devpost</a> | <a href="https://www.youtube.com/watch?v=BbxgxZw8d1w">Demo</a></span><span>Mar 2026</span></div>
+  <ul>
+    <li>Co-developed a texting-based date planner with two teammates (Python, FastAPI, Gemini via Google ADK, Firestore): an LLM intent router sends each message to onboarding, planning, logging, or profile-update flows</li>
+    <li>Gave the planning agent Brave Search, Google Maps, and Google Calendar tools; swapped Twilio for a macOS Messages (chat.db) poller when number provisioning stalled mid-hackathon</li>
+  </ul>
+  <div class="entry row"><span><span class="b">FIRST Robotics Team | Captain, Programming Lead</span> | <a href="https://github.com/RishiReal/2024-Robot-Code">GitHub</a></span><span>Nov 2021 – Jun 2024</span></div>
+  <ul>
+    <li>Deployed a real-time YOLOv5 object-detection model on the robot for target tracking, raising shot accuracy to 80%</li>
+    <li>Programmed autonomous closed-loop control in Java (PID, feedforward, odometry), cutting navigation error 75%</li>
+  </ul>
+  <div class="entry row"><span><span class="b">Exoplanet Search Project</span> (Cornell Data Journal) | <a href="https://github.com/RishiReal/exoplanet-search">GitHub</a></span><span>Feb 2025 – May 2025</span></div>
+  <ul>
+    <li>Led a 4-person team screening 4,000+ NASA exoplanets with SQL, pandas, and R down to 2 habitable candidates</li>
+  </ul>
+
+  <h2>Technical Skills</h2>
+  <div><span class="b">Languages:</span> Python, Java, C++, C#, SQL, R, MATLAB, OCaml, Excel VBA</div>
+  <div><span class="b">Software &amp; Data:</span> FastAPI, Flask, REST APIs, Firestore, pandas, NumPy, Plotly, Git, Linux, unit testing, code review</div>
+  <div><span class="b">AI &amp; ML:</span> LLM agents (MCP, LangGraph, Google ADK), Claude Code, LLM evaluation, PyTorch, JAX, scikit-learn</div>
+</main>
+</body>
+</html>
