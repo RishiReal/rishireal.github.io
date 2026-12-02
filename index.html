@@ -156,16 +156,18 @@
     .exp-desc { color: var(--mid); font-size: 0.93rem; max-width: 64ch; }
     .exp-links { margin-top: 0.6rem; display: flex; gap: 0.45rem; flex-wrap: wrap; align-items: flex-start; }
 
-    /* PROJECTS */
-    .projects-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.75rem 2.25rem; }
-    .project { border-top: 2px solid var(--ink); padding-top: 0.85rem; }
-    .project-name { font-family: var(--serif); font-weight: 600; font-size: 1.08rem; }
-    .project-name a { color: var(--ink); }
-    .project-name a:hover { color: var(--accent); }
-    .project-date { font-size: 0.84rem; color: var(--muted); margin-bottom: 0.45rem; }
-    .project-desc { font-size: 0.92rem; color: var(--mid); }
-    .project-tags { margin-top: 0.7rem; display: flex; flex-wrap: wrap; gap: 0.35rem; }
-
+    /* PRESENTATIONS & POSTERS */
+    .work-list { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    a.work {
+      display: flex; flex-direction: column; gap: 0.3rem;
+      padding: 1rem 1.15rem; border: 1px solid var(--rule); border-radius: 10px;
+      color: var(--ink); background: var(--paper);
+      transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+    }
+    a.work:hover { border-color: var(--accent); box-shadow: 0 4px 14px rgba(43,89,195,0.10); transform: translateY(-1px); text-decoration: none; }
+    .work-kind { display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.74rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); }
+    .work-title { font-family: var(--serif); font-weight: 600; font-size: 1.02rem; line-height: 1.35; }
+    .work-venue { font-size: 0.86rem; color: var(--muted); }
 
     footer { border-top: 1px solid var(--rule); padding: 1.6rem 0; font-size: 0.84rem; color: var(--muted); }
     footer .container { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
@@ -189,7 +191,7 @@
       .exp-when { flex-basis: 100%; margin-left: 0; text-align: left; white-space: normal; }
       .exp-when span { display: inline; }
       .exp-when span + span::before { content: ", "; }
-      .projects-grid { grid-template-columns: 1fr; }
+      .work-list { grid-template-columns: 1fr; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -206,7 +208,7 @@
       <ul class="nav-links">
         <li><a href="#about">About</a></li>
         <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
+        <li><a href="#research">Research</a></li>
       </ul>
     </div>
   </nav>
@@ -361,45 +363,40 @@
           </ol>
         </section>
 
-        <!-- PROJECTS -->
-        <section class="section" id="projects">
-          <h2 class="section-heading">Projects</h2>
-          <div class="projects-grid">
+        <!-- RESEARCH -->
+        <section class="section" id="research">
+          <h2 class="section-heading">Presentations &amp; Posters</h2>
+          <div class="work-list">
 
-            <article class="project">
-              <h3 class="project-name">TerminalTok</h3>
-              <p class="project-date">Oct – Dec 2025</p>
-              <p class="project-desc">A TikTok-style video feed for the terminal, written in OCaml, with a recommender built from scratch.</p>
-              <div class="project-tags"><span class="pub-btn tag">OCaml</span><span class="pub-btn tag">Recommender systems</span></div>
-            </article>
+            <a class="work" href="https://ntrs.nasa.gov/api/citations/20260010910/downloads/QUAnT_Presentation_Gowrishetti_Public.pdf" target="_blank" rel="noopener">
+              <span class="work-kind"><i class="fa-regular fa-file-powerpoint"></i>Presentation</span>
+              <span class="work-title">QUAnT Uncertainty Quantification Presentation</span>
+              <span class="work-venue">NASA Goddard Space Flight Center &middot; NASA Technical Reports Server, 2026</span>
+            </a>
 
-            <article class="project">
-              <h3 class="project-name">Twogether</h3>
-              <p class="project-date">Mar 2026, YHack Spring 2026</p>
-              <p class="project-desc">An SMS-based AI date planner built with multiple LangGraph agents.</p>
-              <div class="project-tags"><span class="pub-btn tag">LangGraph</span><span class="pub-btn tag">Multi-agent</span></div>
-            </article>
+            <a class="work" href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2070556" target="_blank" rel="noopener">
+              <span class="work-kind"><i class="fa-regular fa-file-lines"></i>Abstract</span>
+              <span class="work-title">AGU26 Abstract</span>
+              <span class="work-venue">AGU Annual Meeting, 2026</span>
+            </a>
 
-            <article class="project">
-              <h3 class="project-name"><a href="https://github.com/RishiReal/INFO-1998-Final-Project" target="_blank" rel="noopener">Powerlifting Total Prediction</a></h3>
-              <p class="project-date">Feb – Apr 2025, INFO 1998</p>
-              <p class="project-desc">Predicting a lifter's next meet total from body weight, sex, and past performance, using 640K+ competition records.</p>
-              <div class="project-tags"><span class="pub-btn tag">Python</span><span class="pub-btn tag">Regression</span></div>
-            </article>
+            <a class="work" href="https://sservi.nasa.gov/mars-l1/posters/view?p=chris-bard" target="_blank" rel="noopener">
+              <span class="work-kind"><i class="fa-regular fa-image"></i>Poster</span>
+              <span class="work-title">Solar Wind Uncertainty at Mars</span>
+              <span class="work-venue">Mars-L1 Workshop &middot; NASA SSERVI, 2026</span>
+            </a>
 
-            <article class="project">
-              <h3 class="project-name"><a href="https://github.com/RishiReal/exoplanet-search" target="_blank" rel="noopener">Exoplanet Habitability</a></h3>
-              <p class="project-date">Feb – May 2025, Cornell Data Journal</p>
-              <p class="project-desc">Led a team analyzing 5,000 NASA exoplanets to find the most Earth-like candidates.</p>
-              <div class="project-tags"><span class="pub-btn tag">Python</span><span class="pub-btn tag">R</span></div>
-            </article>
+            <a class="work" href="600_Poster_Gowrishetti.pdf" target="_blank" rel="noopener">
+              <span class="work-kind"><i class="fa-regular fa-image"></i>Poster</span>
+              <span class="work-title">Multi-Fidelity UQ in Space Missions</span>
+              <span class="work-venue">NASA Goddard Space Flight Center, 2026</span>
+            </a>
 
-            <article class="project">
-              <h3 class="project-name"><a href="https://github.com/RishiReal/2024-Robot-Code" target="_blank" rel="noopener">FIRST Robotics</a></h3>
-              <p class="project-date">2021 – 2024, captain and programming lead</p>
-              <p class="project-desc">Programmed autonomous driving and computer vision for our competition robot.</p>
-              <div class="project-tags"><span class="pub-btn tag">Java</span><span class="pub-btn tag">Computer vision</span></div>
-            </article>
+            <a class="work" href="https://drive.google.com/file/d/1HIOF-HLAIsM-MNfiDT4pAjEVxhBXru6J/view?usp=sharing" target="_blank" rel="noopener">
+              <span class="work-kind"><i class="fa-regular fa-file-pdf"></i>Technical Report</span>
+              <span class="work-title">LLM Agents as Gradient-Free Solvers for Physics Inverse Problems</span>
+              <span class="work-venue">Computational Mechanics &amp; Scientific AI Lab, Cornell, 2026</span>
+            </a>
 
           </div>
         </section>
