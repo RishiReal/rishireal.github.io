@@ -138,13 +138,12 @@
       const all = [...log[l].map(([t, v]) => ({ t, v, l })), ...meetPts].sort((a, b) => a.t - b.t);
       let best = 0, d = '';
       for (const p of all) {
-        if (!p.meet) svg += `<circle cx="${x(p.t)}" cy="${y(p.v)}" r="2" fill="var(--${l})" opacity="0.5"/>`;
         if (p.v > best) { d += d ? `H${x(p.t)}V${y(p.v)}` : `M${x(p.t)},${y(p.v)}`; best = p.v; }
       }
       svg += `<path d="${d}H${W - R}" fill="none" stroke="var(--${l})" stroke-width="2"/><text class="val" x="${W - R + 8}" y="${y(best) + 5}">${best}</text>`;
       const top = all.find(p => p.v === best);
       svg += `<circle cx="${x(top.t)}" cy="${y(top.v)}" r="4.5" fill="var(--${l})"/>`;
-      rings.push(...meetPts); points.push(...all);
+      rings.push(...meetPts); points.push(...meetPts, top);
     }
     for (const p of rings) svg += `<circle cx="${x(p.t)}" cy="${y(p.v)}" r="5.5" fill="#fff" stroke="var(--${p.l})" stroke-width="2.5"/>`;
     svg += `<text class="val" x="${x(2023.88) - 12}" y="${y(202.5) - 2}" text-anchor="end">${wide ? 'Former American record' : 'Former record'}</text>`;
@@ -158,7 +157,7 @@
       const dist = p => Math.hypot(x(p.t) - px, y(p.v) - py) - (p.meet ? 8 : 0);
       const p = points.reduce((a, b) => dist(b) < dist(a) ? b : a);
       tip.hidden = false;
-      tip.innerHTML = `<strong>${p.l[0].toUpperCase() + p.l.slice(1)}: ${p.v} kg</strong><br>${p.meet ? `${p.meet.name}, Nov ${Math.floor(p.t)}` : `Training, around ${Math.floor(p.t)}`}`;
+      tip.innerHTML = `<strong>${p.l[0].toUpperCase() + p.l.slice(1)}: ${p.v} kg</strong><br>${p.meet ? `${p.meet.name}, Nov ${Math.floor(p.t)}` : 'Gym best, Nov 2025'}`;
       const cx = x(p.t) / k;
       tip.style.left = Math.max(0, Math.min(box.width - tip.offsetWidth, cx - tip.offsetWidth / 2)) + 'px';
       const above = y(p.v) / k - tip.offsetHeight - 14;
