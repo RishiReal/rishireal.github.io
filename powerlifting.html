@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Powerlifting | Rishik Gowrishetti</title>
+  <meta name="description" content="Rishik Gowrishetti's powerlifting: best lifts, titles and training log." />
+  <style>
+    :root {
+      --wash: #f5f7fb; --ink: #1a2433; --mid: #4a5566; --muted: #667083; --rule: #e4e7ec;
+      --accent: #2b59c3; --squat: #1a8a5f; --bench: #c2571a; --deadlift: #2b59c3;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #fff; color: var(--ink); font-size: 16px; line-height: 1.6;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
+    .container { max-width: 920px; margin: 0 auto; padding: 0 2rem; }
+    nav { border-bottom: 1px solid var(--rule); }
+    nav .container { height: 60px; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    nav a:first-child { color: var(--ink); font-weight: 600; font-size: 1.1rem; }
+    nav a:last-child { font-size: 0.9rem; }
+
+    .hero { display: grid; grid-template-columns: 1fr 270px; gap: 3rem; align-items: center; padding: 3rem 0; }
+    .plate { display: block; width: 100%; }
+    h1 { font-size: clamp(2rem, 4.5vw, 2.6rem); line-height: 1.1; letter-spacing: -0.01em; font-weight: 600; }
+    .lifts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem 2rem; margin-top: 2rem; }
+    .lifts dt { color: var(--mid); font-size: 0.92rem; }
+    .lifts dd { font-size: 2.3rem; font-weight: 600; line-height: 1.15; }
+    .lifts dd small { font-size: 1rem; font-weight: 500; }
+    .lifts dd span { display: block; font-size: 0.86rem; font-weight: 400; color: var(--muted); }
+
+    section { padding: 2.75rem 0; border-top: 1px solid var(--rule); }
+    h2 { font-size: 1.6rem; font-weight: 600; margin-bottom: 1.2rem; }
+    .titles { list-style: none; }
+    .titles li { display: flex; gap: 1.5rem; padding: 0.9rem 0; border-top: 1px dashed var(--rule); }
+    .titles li:first-child { border-top: none; padding-top: 0; }
+    .titles time { color: var(--muted); font-size: 0.92rem; flex: 0 0 3rem; padding-top: 0.1rem; }
+    .titles p { color: var(--mid); font-size: 0.93rem; }
+
+    .status { color: var(--mid); font-size: 0.92rem; margin: -0.9rem 0 1.2rem; }
+    .legend { display: flex; flex-wrap: wrap; gap: 0.3rem 1.2rem; font-size: 0.88rem; color: var(--mid); margin-bottom: 0.5rem; }
+    .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 0.4rem; }
+    .legend .ring { background: #fff; border: 2px solid var(--mid); }
+    .chart { position: relative; }
+    .chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+    .chart text { fill: var(--mid); font-size: 13px; }
+    .chart .val { fill: var(--ink); font-weight: 600; }
+    .tip {
+      position: absolute; top: 0; pointer-events: none; background: #fff; border: 1px solid var(--rule); border-radius: 8px;
+      box-shadow: 0 4px 14px rgba(26,36,51,0.1); padding: 0.5rem 0.75rem; font-size: 0.84rem; white-space: nowrap;
+    }
+    footer { border-top: 1px solid var(--rule); padding: 1.6rem 0; font-size: 0.84rem; color: var(--muted); }
+
+    @media (max-width: 680px) {
+      .container { padding: 0 1.1rem; }
+      .hero { grid-template-columns: 1fr; gap: 2rem; padding: 2.25rem 0; }
+      .plate { max-width: 220px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav aria-label="Main">
+    <div class="container">
+      <a href="index.html">Rishik Gowrishetti</a>
+      <a href="index.html">Back to main site</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="hero">
+      <div>
+        <h1>Powerlifting</h1>
+        <dl class="lifts">
+          <div><dt>Squat</dt><dd>150 <small>kg</small><span>Best at a meet: 145 kg</span></dd></div>
+          <div><dt>Bench</dt><dd>100 <small>kg</small><span>Best at a meet: 87.5 kg</span></dd></div>
+          <div><dt>Deadlift</dt><dd>227 <small>kg</small><span>Best at a meet: 212.5 kg</span></dd></div>
+          <div><dt>Total</dt><dd>477 <small>kg</small><span>Best at a meet: 445 kg</span></dd></div>
+        </dl>
+      </div>
+      <img class="plate" src="plate.webp" alt="Red 25 kg Texas Power Bars plate" onerror="this.remove()" />
+    </div>
+
+    <section>
+      <h2>Titles</h2>
+      <ul class="titles">
+        <li><time>2025</time><div><strong>Ivy League champion</strong><p>1st in the 60 kg class. Cornell also won the team title.</p></div></li>
+        <li><time>2024</time><div><strong>Ivy League Cup, 2nd place</strong><p>60 kg class.</p></div></li>
+        <li><time>2023</time><div><strong>Former American deadlift record</strong><p>Set at 202.5 kg, USA Powerlifting 56 kg class, teen division.</p></div></li>
+        <li><time>2022</time><div><strong>CT Liftsgiving Open, 1st place</strong><p>56 kg class, teen division.</p></div></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Training log (kg)</h2>
+      <p class="status">Currently: taking a break, March – December 2026</p>
+      <div class="legend" aria-hidden="true">
+        <span><i style="background:var(--deadlift)"></i>Deadlift</span>
+        <span><i style="background:var(--squat)"></i>Squat</span>
+        <span><i style="background:var(--bench)"></i>Bench</span>
+        <span><i class="ring"></i>Meet</span>
+      </div>
+      <div class="chart" id="chart"></div>
+    </section>
+  </main>
+
+  <footer><div class="container">© 2026 Rishik Gowrishetti</div></footer>
+
+  <script>
+    // [approx. year, top weight in kg] for each logged session
+    const log = {"squat":[[2022.002,54.5],[2022.008,59],[2022.013,54.5],[2022.02,59],[2022.026,54.5],[2022.034,61],[2022.041,61],[2022.054,63.5],[2022.067,63.5],[2022.082,63.5],[2022.097,66],[2022.107,66],[2022.118,68],[2022.131,66],[2022.139,70.5],[2022.159,63.5],[2022.161,72.5],[2022.188,75],[2022.206,66],[2022.213,77],[2022.238,77],[2022.257,68],[2022.266,79.5],[2022.283,72.5],[2022.293,81.5],[2022.306,75],[2022.331,79.5],[2022.344,81.5],[2022.355,68],[2022.369,88.5],[2022.376,84],[2022.385,72.5],[2022.401,95.5],[2022.407,86],[2022.414,77],[2022.423,77],[2022.435,100],[2022.44,88.5],[2022.46,90.5],[2022.47,79.5],[2022.475,95.5],[2022.481,88.5],[2022.501,93],[2022.51,81.5],[2022.525,84],[2022.531,77],[2022.54,90.5],[2022.546,88.5],[2022.557,79.5],[2022.572,90.5],[2022.577,93],[2022.586,88.5],[2022.602,90.5],[2022.612,90.5],[2022.633,93],[2022.641,86],[2022.662,90.5],[2022.673,86],[2022.68,90.5],[2022.691,95.5],[2022.698,97.5],[2022.708,95.5],[2022.719,100],[2022.731,97.5],[2022.742,102],[2022.755,102],[2022.779,102],[2022.791,97.5],[2022.801,102],[2022.815,104.5],[2022.84,106.5],[2022.881,66],[2022.901,95.5],[2022.906,102],[2022.955,104.5],[2023.001,106.5],[2023.022,77],[2023.047,109],[2023.088,109],[2023.114,113.5],[2023.159,115.5],[2023.228,109],[2023.248,113.5],[2023.249,104.5],[2023.28,118],[2023.289,109],[2023.315,113.5],[2023.33,115.5],[2023.361,118],[2023.381,120],[2023.39,118],[2023.42,122.5],[2023.431,109],[2023.441,111],[2023.457,109],[2023.468,115.5],[2023.481,118],[2023.491,120],[2023.504,118],[2023.518,113.5],[2023.544,120],[2023.565,122.5],[2023.587,111],[2023.718,120],[2023.73,122.5],[2023.745,122.5],[2023.795,124.5],[2023.806,124.5],[2023.819,127],[2023.849,129.5],[2024.551,68],[2024.592,68],[2024.844,118],[2025.802,131.5],[2025.833,136],[2025.84,150],[2025.863,120],[2025.88,127],[2025.903,129.5],[2025.922,129.5],[2025.946,134],[2025.966,136],[2025.979,113.5],[2025.986,127],[2026.033,131.5],[2026.048,122.5],[2026.076,120],[2026.095,129.5],[2026.118,120],[2026.134,131.5],[2026.176,127],[2026.206,120]],"bench":[[2022.144,38.5],[2022.176,38.5],[2022.202,41],[2022.216,45.5],[2022.226,43],[2022.242,45.5],[2022.297,50],[2022.307,47.5],[2022.345,45.5],[2022.369,56.5],[2022.377,50],[2022.402,56.5],[2022.408,52],[2022.436,59],[2022.441,54.5],[2022.461,54.5],[2022.476,61],[2022.482,54.5],[2022.496,61],[2022.502,54.5],[2022.532,52],[2022.541,56.5],[2022.547,54.5],[2022.573,61],[2022.578,56.5],[2022.603,59],[2022.628,61],[2022.634,59],[2022.658,63.5],[2022.662,59],[2022.674,61],[2022.681,56.5],[2022.692,56.5],[2022.699,56.5],[2022.709,59],[2022.72,56.5],[2022.732,61],[2022.743,59],[2022.76,59],[2022.773,59],[2022.785,61],[2022.795,54.5],[2022.806,63.5],[2022.82,59],[2022.831,63.5],[2022.845,59],[2022.916,59],[2022.938,56.5],[2022.962,61],[2022.982,61],[2023.011,63.5],[2023.04,63.5],[2023.051,66],[2023.061,66],[2023.075,61],[2023.095,68],[2023.108,66],[2023.118,70.5],[2023.133,70.5],[2023.149,72.5],[2023.176,75],[2023.177,63.5],[2023.193,68],[2023.204,61],[2023.214,70.5],[2023.222,70.5],[2023.235,70.5],[2023.254,72.5],[2023.263,70.5],[2023.272,79.5],[2023.305,75],[2023.316,77],[2023.327,79.5],[2023.342,75],[2023.356,81.5],[2023.367,79.5],[2023.372,72.5],[2023.392,77],[2023.421,84],[2023.432,79.5],[2023.442,77],[2023.469,79.5],[2023.473,77],[2023.492,81.5],[2023.505,72.5],[2023.509,79.5],[2023.519,79.5],[2023.539,75],[2023.566,77],[2023.588,68],[2023.614,70.5],[2023.668,72.5],[2023.708,77],[2023.731,72.5],[2023.746,79.5],[2023.796,75],[2023.807,81.5],[2023.82,77],[2023.842,77],[2023.904,72.5],[2023.981,66],[2024.023,63.5],[2024.105,68],[2024.158,68],[2024.85,77],[2025.812,86],[2025.84,100],[2025.866,70.5],[2025.916,72.5],[2025.958,72.5],[2025.997,81.5],[2026.021,75],[2026.059,75],[2026.104,79.5],[2026.143,81.5],[2026.162,79.5],[2026.193,81.5]],"deadlift":[[2022.016,68],[2022.029,70.5],[2022.042,72.5],[2022.055,75],[2022.068,77],[2022.083,77],[2022.098,79.5],[2022.108,79.5],[2022.118,72.5],[2022.132,79.5],[2022.148,81.5],[2022.17,84],[2022.197,86],[2022.221,88.5],[2022.245,88.5],[2022.258,75],[2022.274,90.5],[2022.284,79.5],[2022.301,93],[2022.308,81.5],[2022.32,95.5],[2022.332,90.5],[2022.349,95.5],[2022.36,84],[2022.37,102],[2022.381,100],[2022.39,86],[2022.403,104.5],[2022.411,100],[2022.418,90.5],[2022.426,90.5],[2022.437,109],[2022.445,102],[2022.451,127],[2022.464,100],[2022.477,109],[2022.486,102],[2022.497,106.5],[2022.506,104.5],[2022.515,95.5],[2022.526,95.5],[2022.536,86],[2022.542,100],[2022.55,97.5],[2022.562,95.5],[2022.574,109],[2022.581,104.5],[2022.591,102],[2022.606,106.5],[2022.617,102],[2022.629,109],[2022.636,109],[2022.646,100],[2022.659,109],[2022.666,104.5],[2022.677,143],[2022.685,109],[2022.703,109],[2022.714,109],[2022.724,109],[2022.735,109],[2022.746,115.5],[2022.759,118],[2022.773,120],[2022.784,115.5],[2022.794,120],[2022.805,118],[2022.819,124.5],[2022.83,120],[2022.844,127],[2022.915,118],[2022.93,120],[2022.944,122.5],[2022.961,124.5],[2022.974,124.5],[2023.01,129.5],[2023.033,127],[2023.05,131.5],[2023.06,131.5],[2023.081,129.5],[2023.094,134],[2023.117,136],[2023.124,131.5],[2023.144,138.5],[2023.174,143],[2023.194,145],[2023.207,145],[2023.221,145],[2023.268,154],[2023.292,145],[2023.319,161],[2023.326,163.5],[2023.402,145],[2023.415,168],[2023.426,149.5],[2023.453,163.5],[2023.477,170],[2023.487,163.5],[2023.512,172.5],[2023.548,172.5],[2023.572,168],[2023.573,143],[2023.582,163.5],[2023.593,152],[2023.619,154],[2023.647,156.5],[2023.671,159],[2023.698,161],[2023.722,163.5],[2023.736,165.5],[2023.763,168],[2023.778,170],[2023.801,172.5],[2023.824,174.5],[2023.845,177],[2023.914,172.5],[2023.992,163.5],[2024.033,159],[2025.806,183.5],[2025.837,186],[2025.84,227],[2025.864,188],[2025.891,183.5],[2025.914,193],[2025.957,199.5],[2026.011,206.5],[2026.073,190.5],[2026.117,202],[2026.181,199.5],[2026.215,206.5]]};
+    // Meet results in kg; null = no successful lift
+    const meets = [
+      { t: 2022.85, name: 'CT Liftsgiving Open', short: 'CT', squat: 117.5, bench: 70, deadlift: 160 },
+      { t: 2023.88, name: 'MA States', short: 'MA', squat: null, bench: null, deadlift: 202.5 },
+      { t: 2024.86, name: 'Ivy League Cup', short: 'Ivies', squat: 132.5, bench: 85, deadlift: 185 },
+      { t: 2025.85, name: 'Ivy League Cup', short: 'Ivies', squat: 145, bench: 87.5, deadlift: 212.5 },
+    ];
+    const lifts = ['deadlift', 'squat', 'bench'], wide = innerWidth > 680;
+    const W = wide ? 850 : 360, H = wide ? 420 : 380, L = 36, R = 40, T = 34, B = 30, T0 = 2022, T1 = 2026.25, MAX = 250;
+    const x = t => L + (t - T0) / (T1 - T0) * (W - L - R), y = v => T + (1 - v / MAX) * (H - T - B);
+
+    let svg = '';
+    for (let v = 0; v <= MAX; v += 50)
+      svg += `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="#e4e7ec"/><text x="${L - 10}" y="${y(v) + 4}" text-anchor="end">${v}</text>`;
+    for (let t = 2022; t <= 2026; t++) svg += `<text x="${x(t)}" y="${H - 6}" text-anchor="middle">${t}</text>`;
+    for (const m of meets)
+      svg += `<rect x="${x(m.t) - 7}" y="${T}" width="14" height="${H - T - B}" fill="#dce5f8" opacity="0.7"/><text class="val" x="${x(m.t)}" y="${T - 12}" text-anchor="middle">${wide ? m.name : m.short}</text>`;
+
+    const points = [], rings = [];
+    for (const l of lifts) {
+      const meetPts = meets.filter(m => m[l] != null).map(m => ({ t: m.t, v: m[l], l, meet: m }));
+      const all = [...log[l].map(([t, v]) => ({ t, v, l })), ...meetPts].sort((a, b) => a.t - b.t);
+      let best = 0, d = '';
+      for (const p of all) {
+        if (!p.meet) svg += `<circle cx="${x(p.t)}" cy="${y(p.v)}" r="2" fill="var(--${l})" opacity="0.5"/>`;
+        if (p.v > best) { d += d ? `H${x(p.t)}V${y(p.v)}` : `M${x(p.t)},${y(p.v)}`; best = p.v; }
+      }
+      svg += `<path d="${d}H${W - R}" fill="none" stroke="var(--${l})" stroke-width="2"/><text class="val" x="${W - R + 8}" y="${y(best) + 5}">${best}</text>`;
+      const top = all.find(p => p.v === best);
+      svg += `<circle cx="${x(top.t)}" cy="${y(top.v)}" r="4.5" fill="var(--${l})"/>`;
+      rings.push(...meetPts); points.push(...all);
+    }
+    for (const p of rings) svg += `<circle cx="${x(p.t)}" cy="${y(p.v)}" r="5.5" fill="#fff" stroke="var(--${p.l})" stroke-width="2.5"/>`;
+    svg += `<text class="val" x="${x(2023.88) - 12}" y="${y(202.5) - 2}" text-anchor="end">${wide ? 'Former American record' : 'Former record'}</text>`;
+    svg += '<circle id="hit" r="8" fill="none" stroke="#1a2433" stroke-width="1.5" visibility="hidden"/>';
+
+    const chart = document.getElementById('chart');
+    chart.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Squat, bench and deadlift from 2022 to 2026, with four meets highlighted. Best squat rose to 150 kilograms, bench to 100 and deadlift to 227, all in November 2025.">${svg}</svg><div class="tip" hidden></div>`;
+    const tip = chart.querySelector('.tip'), hit = chart.querySelector('#hit');
+    chart.onpointermove = chart.onpointerdown = e => {
+      const box = chart.getBoundingClientRect(), k = W / box.width, px = (e.clientX - box.left) * k, py = (e.clientY - box.top) * k;
+      const dist = p => Math.hypot(x(p.t) - px, y(p.v) - py) - (p.meet ? 8 : 0);
+      const p = points.reduce((a, b) => dist(b) < dist(a) ? b : a);
+      tip.hidden = false;
+      tip.innerHTML = `<strong>${p.l[0].toUpperCase() + p.l.slice(1)}: ${p.v} kg</strong><br>${p.meet ? `${p.meet.name}, Nov ${Math.floor(p.t)}` : `Training, around ${Math.floor(p.t)}`}`;
+      const cx = x(p.t) / k;
+      tip.style.left = Math.max(0, Math.min(box.width - tip.offsetWidth, cx - tip.offsetWidth / 2)) + 'px';
+      const above = y(p.v) / k - tip.offsetHeight - 14;
+      tip.style.top = (above > 0 ? above : y(p.v) / k + 14) + 'px';
+      hit.setAttribute('cx', x(p.t)); hit.setAttribute('cy', y(p.v)); hit.setAttribute('visibility', 'visible');
+    };
+    chart.onpointerleave = () => { tip.hidden = true; hit.setAttribute('visibility', 'hidden'); };
+  </script>
+</body>
+</html>
